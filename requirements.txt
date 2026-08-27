@@ -1,0 +1,8 @@
+streamlit
+python-dotenv
+langchain
+langchain-chroma
+langchain-huggingface
+langchain-openai
+langchain-text-splitters
+sentence-transformers
